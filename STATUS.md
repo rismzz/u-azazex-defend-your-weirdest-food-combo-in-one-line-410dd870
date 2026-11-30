@@ -21,7 +21,7 @@ Ide: pembelaan tanpa minta maaf — kombinasi aneh dibingkai sebagai argumen ras
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870 (PUBLIC)
-- Commit final: 85dbc2055ee82aae30a39500bc7dcb3fdb8ed3fc (remote HEAD, tree bersih)
+- Commit final: 3a2f2e8cd9cbc01c58c08c07c817d9e2dd3939ee (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo terverifikasi: homepage https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870 + topic makefun.
